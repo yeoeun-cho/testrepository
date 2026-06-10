@@ -1,0 +1,1 @@
+- [QA 환경 제약](project_qa-env-gaps.md) — package.json에 test/typecheck/lint 스크립트 없음(build에 tsc 포함), Figma MCP 미연결로 라이브 비교 불가
